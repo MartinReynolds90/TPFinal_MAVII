@@ -1,0 +1,34 @@
+# Build folders
+Bin/
+Build/
+x64/
+Debug/
+Release/
+
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.obj
+*.ilk
+*.lib
+*.exp
+
+# Logs
+*.log
+
+# SFML build artifacts
+*.cache
+
+# Temporary files
+*.tlog
+*.ipch
+*.db
+*.opendb
+
